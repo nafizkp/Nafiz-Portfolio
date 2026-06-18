@@ -57,6 +57,6 @@ To begin my professional career as a Graduate Engineer and contribute to infrast
 
 Email: mnkhansv@gmail.com
 
-LinkedIn: www.linkedin.com/in/mohammad-nafiz-khan
+LinkedIn: www.linkedin.com/in/nafiz-khan-4136611b3
 
 Location: Andhra Pradesh, India
